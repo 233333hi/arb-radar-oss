@@ -1,5 +1,7 @@
 # arb-radar-oss (v1.1.0)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-233333hi-arb-radar-oss-14777e39/badge.svg)](https://www.tensorblock.co/mcp/servers/github-233333hi-arb-radar-oss-14777e39)
+
 Zero-dependency Python standard-library core for **read-only** market spread analytics, correlated macro-cluster exposure capping, Maker vs Taker breakeven edge simulation, zero-leverage CN hardware velocity stress-testing, and local stdio MCP serving (`8/8` tools).
 
 > **Safety & Compliance Notice:** Strictly read-only research & local pricing math (`read_only: true`, `auto_trade_enabled: false`, `spend_cap_usd: 0.0`, `zero_leverage: true`, `not_financial_advice: true`). Zero wallet keys, zero order placement, zero outbound HTTP POST calls. Not financial or trading advice.
